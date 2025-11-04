@@ -9,7 +9,7 @@ RR: "Appendix III: Setting Up The Game"
         1. If you are multi-handing, use the `Sit` button in the top bar to switch players.
     2. Placing investigator cards is automatically done by DragnCards after loading investigator decks (below).
 2. **Take trauma damage/horror.**
-    1. This is prompted by DragnCards after loading investigator decks (below).
+    1. This is prompted by DragnCards after loading a scenario (below).
 3. **Choose ... the lead investigator.**
     1. By default, DragnCards will set the first user in the game as the first player.
     2. In the top bar, click the `1st` dropdown next to the username to change the first player.
