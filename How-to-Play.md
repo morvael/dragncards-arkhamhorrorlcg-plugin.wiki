@@ -1,4 +1,4 @@
-This single-page walkthrough documents how to use hotkeys during a game round. Many of the hotkeys can be considered optional, but using them helps create a readable game log, useful for when multiple players are taking turns asynchronously.
+This single-page walkthrough shows how to use hotkeys during a game round. Many of the hotkeys can be considered optional, but using them helps create a readable game log, useful for when multiple players are taking turns asynchronously.
 
 # Setup
 
