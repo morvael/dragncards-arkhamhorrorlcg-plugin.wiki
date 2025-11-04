@@ -65,7 +65,8 @@ RR: "Appendix II: Timing and Gameplay"
     3. **[2.2] Next investigator’s turn begins.** *The investigators may take their turns in any order.*
         1. If you are playing solo, your investigator's turn will automatically begin.
         2. If you are playing with multiple investigators, hover over an investigator and start their turn with hotkey `I`.
-            1. Starting/ending turns is optional if you disable "Loop until investigators done" (hotkey `Shift + Tab`).
+            1. The last investigator's turn will automatically start once the previous investigator's turn ends.
+            2. Starting/ending turns is optional if you disable "Loop until investigators done" (hotkey `Shift + Tab`).
         3. Use hotkey `ArrowDown` to move to the next game step.
     4. **[PLAYER WINDOW]** *Players may use free triggered abilities.*
         1. Use hotkey `ArrowDown` to move to the next game step.
@@ -93,7 +94,11 @@ actions ... The three actions an investigator performs during his or her turn ma
                 1. `TODO`
             9. *Attempt to **evade** an enemy engaged with you.*
                 1. `TODO`
-    1. `TODO`
+    6. **[2.2.2] Investigator's turn ends.** 
+        1. If you are playing solo, hover over your investigator and end your turn with hotkey `I`.
+        2. If you are playing with multiple investigators, hover over the active investigator and end their turn with hotkey `I`.
+        3. If there are investigators who have yet to take a turn, you'll start a new **[2.2]** game step.
+    7. `TODO`
 3. **[3.0] Enemy phase**
     1. `TODO`
 4. **[4.0] Upkeep phase**
