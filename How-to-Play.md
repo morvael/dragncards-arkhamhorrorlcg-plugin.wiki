@@ -23,7 +23,7 @@ RR: "Appendix III: Setting Up The Game"
     5. To shuffle manually, click the player deck's bar menu (<img src="https://upload.wikimedia.org/wikipedia/commons/1/1c/Octicons-three-bars.svg" width="10">) and choose `Shuffle`.
 5. **Assemble token pool.**
     1. In DragnCards, these are handled with token hotkeys.
-    2. To see a list of token hotkeys, and all other hotkeys, hold `<tab>`.
+    2. To see a list of token hotkeys, and all other hotkeys, hold `Tab`.
 6. **Assemble the chaos bag.**
     1. To load a scenario, use `Menu > Load > Load prebuilt deck`.
     2. DragnCards will prompt for starting physical and mental trauma for the current investigator.
@@ -65,7 +65,7 @@ RR: "Appendix II: Timing and Gameplay"
     3. **[2.2] Next investigator’s turn begins.** *The investigators may take their turns in any order.*
         1. If you are playing solo, your investigator's turn will automatically begin.
         2. If you are playing with multiple investigators, hover over an investigator and start their turn with hotkey `I`.
-            1. Starting/ending turns is optional if you disable "Loop until investigators done" within Preferences (hotkey `Shift + P`).
+            1. Starting/ending turns is optional if you disable "Loop until investigators done" (hotkey `Shift + Tab`).
         3. Use hotkey `ArrowDown` to move to the next game step.
     4. **[PLAYER WINDOW]** *Players may use free triggered abilities.*
         1. Use hotkey `ArrowDown` to move to the next game step.
