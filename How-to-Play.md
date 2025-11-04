@@ -5,6 +5,8 @@ This single-page walkthrough attempts to document how to use hotkeys during a ga
 RR: "Appendix III: Setting Up The Game"
 
 1. **Choose investigators.**
+    1. Set the player count with `Menu > Number of players`. If you are multi-handing, use the `Sit` button in the top bar to simulate multiple players.
+    2. Placing investigator cards is automatically done by DragnCards after loading investigator decks below.
 2. **Take trauma damage/horror.**
 3. **Choose ... the lead investigator.**
 4. **Assemble and shuffle the investigator decks.**
