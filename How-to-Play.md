@@ -15,7 +15,7 @@ RR: "Appendix III: Setting Up The Game"
     2. In the top bar, click the `1st` dropdown next to the username to change the first player.
 4. **Assemble and shuffle the investigator decks.**
     1. To load prebuilt starter decks, use `Menu > Load > Load prebuilt deck > Starter Decks`.
-    2. To load custom decks from ArkhamDB, use `Menu > Load > Load via URL`.
+    2. To load custom decks from ArkhamDB or arkham.build, use `Menu > Load > Load via URL`.
     3. If you are multi-handing, `Sit` in each seat and load that player's investigator deck.
     4. DragnCards will automatically shuffle investigator decks before play begins.
     5. To shuffle manually, click the player deck's bar menu (<img src="https://upload.wikimedia.org/wikipedia/commons/1/1c/Octicons-three-bars.svg" width="10">) and choose `Shuffle`.
