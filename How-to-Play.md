@@ -63,8 +63,8 @@ RR: "Appendix II: Timing and Gameplay"
     2. **[PLAYER WINDOW]** *Players may use free triggered abilities.*
         1. Use hotkey `ArrowDown` to move to the next game step.
     3. **[2.2] Next investigator’s turn begins.** *The investigators may take their turns in any order.*
-        2. Hover over an investigator and start their turn with hotkey `I`.
-        1. Use hotkey `ArrowDown` to move to the next game step.
+        1. Hover over an investigator and start their turn with hotkey `I`.
+        2. Use hotkey `ArrowDown` to move to the next game step.
     4. **[PLAYER WINDOW]** *Players may use free triggered abilities.*
         1. Use hotkey `ArrowDown` to move to the next game step.
     5. **[2.2.1] Investigator takes an action, if able.** *During his or her turn, an investigator is permitted to take three
