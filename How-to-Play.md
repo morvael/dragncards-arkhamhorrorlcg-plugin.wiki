@@ -8,7 +8,7 @@ RR: "Appendix III: Setting Up The Game"
 
 1. **Choose investigators.**
     1. Set the player count with `Menu > Number of players`.
-        1. If you're multi-handing, use the `Sit` button in the top bar to switch players.
+        1. If multi-handing, use the `Sit` button in the top bar to switch players.
     2. Placing investigator cards is automatically done by DragnCards after loading investigator decks (below).
 2. **Take trauma damage/horror.**
     1. This is prompted by DragnCards after loading a scenario (below).
@@ -18,7 +18,7 @@ RR: "Appendix III: Setting Up The Game"
 4. **Assemble and shuffle the investigator decks.**
     1. To load prebuilt starter decks, use `Menu > Load > Load prebuilt deck > Starter Decks`.
     2. To load custom decks from ArkhamDB or arkham.build, use `Menu > Load > Load via URL`.
-    3. If you're multi-handing, `Sit` in each seat and load that player's investigator deck.
+    3. If multi-handing, `Sit` in each seat and load that player's investigator deck.
     4. DragnCards will automatically shuffle investigator decks before play begins.
     5. To shuffle manually, click the player deck's bar menu (<img src="https://upload.wikimedia.org/wikipedia/commons/1/1c/Octicons-three-bars.svg" width="10">) and choose `Shuffle`.
 5. **Assemble token pool.**
@@ -27,7 +27,7 @@ RR: "Appendix III: Setting Up The Game"
 6. **Assemble the chaos bag.**
     1. To load a scenario, use `Menu > Load > Load prebuilt deck`.
     2. DragnCards will prompt for starting physical and mental trauma for the current investigator.
-        1. If you're multi-handing, `Sit` in each seat to set trauma for each investigator.
+        1. If multi-handing, `Sit` in each seat to set trauma for each investigator.
     3. DragnCards will prompt the lead investigator to set the scenario's difficulty.
     4. DragnCards will automatically assemble the chaos bag, viewable with hotkey `B`.
 7. **Collect starting resources.**
@@ -35,7 +35,7 @@ RR: "Appendix III: Setting Up The Game"
 8. **Draw opening hands.**
     1. This is automatically done by DragnCards after loading the scenario (above).
     2. The current player will be given the option to mulligan cards or not.
-        1. If you're multi-handing, `Sit` in each seat to resolve mulligans.
+        1. If multi-handing, `Sit` in each seat to resolve mulligans.
 9. **Read the scenario introduction...**
 10. **Perform the scenario setup instructions...**
     1. This is automatically done by DragnCards during the [[scenario setup procedure|3.-Scenario-setup-procedure]].
@@ -63,8 +63,8 @@ RR: "Appendix II: Timing and Gameplay"
     2. **[PLAYER WINDOW]** *Players may use free triggered abilities.*
         1. Use hotkey `ArrowDown` to move to the next game step.
     3. **[2.2] Next investigator’s turn begins.** *The investigators may take their turns in any order.*
-        1. If you're playing solo, your investigator's turn will automatically begin.
-        2. If you're playing with multiple investigators, hover over an investigator and start their turn with hotkey `I`.
+        1. If playing solo, your investigator's turn will automatically begin.
+        2. If playing with multiple investigators, hover over an investigator and start their turn with hotkey `I`.
             1. The last investigator's turn will automatically start once the previous investigator's turn ends.
             2. Starting/ending turns is optional if you disable "Loop until investigators done" (hotkey `Shift + Tab`).
         3. Use hotkey `ArrowDown` to move to the next game step.
@@ -74,7 +74,7 @@ RR: "Appendix II: Timing and Gameplay"
 actions ... The three actions an investigator performs during his or her turn may be any of the [below], in any order, and may even be the same action three times in a row ... An investigator may end his or her turn early if there are no other actions he or she wishes to perform.*
         1. ***Important:** When an investigator is engaged with one or more enemies and takes an action other than to **fight**, to **evade**, or to activate a **parley** or **resign** ability, each of those enemies makes an attack of opportunity against the investigator, in the order of the investigator’s choosing.*
             1. `TODO`
-        2. To indicate you're taking an action, use hotkey `.` or `>`. This will leave a note in the game log and increase the action counter in the top bar. *An action can be used to do one of the following:*
+        2. To indicate you are taking an action, use hotkey `.` or `>`. This will leave a note in the game log and increase the action counter in the top bar. *An action can be used to do one of the following:*
             1. ***Investigate** your location.*
                 1. `TODO`
             2. ***Move** to a connecting location.*
@@ -95,8 +95,8 @@ actions ... The three actions an investigator performs during his or her turn ma
             9. *Attempt to **evade** an enemy engaged with you.*
                 1. `TODO`
     6. **[2.2.2] Investigator's turn ends.** 
-        1. If you're playing solo, hover over your investigator and end your turn with hotkey `I`.
-        2. If you're playing with multiple investigators, hover over the active investigator and end their turn with hotkey `I`.
+        1. If playing solo, hover over your investigator and end your turn with hotkey `I`.
+        2. If playing with multiple investigators, hover over the active investigator and end their turn with hotkey `I`.
             1. DragnCards will automatically flip the investigator's mini-card to the colorless side.
         3. If there are investigators who have yet to take a turn, you'll return to **[2.2]**.
             4. Otherwise, use hotkey `ArrowDown` to move to the next phase.
