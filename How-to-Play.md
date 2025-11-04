@@ -74,7 +74,7 @@ actions ... The three actions an investigator performs during his or her turn ma
             4. ***Resource** (gain 1 resource).*
                 1. `TODO`
             5. ***Play** an asset or event card from your hand.*
-                1. Reminder: *A fast card does not cost an action to be played and is not played using the "Play" action.*
+                1. Reminder (RR: "Fast"): *A fast card does not cost an action to be played and is not played using the "Play" action ... Because fast cards do not cost actions to play, they do not provoke attacks of opportunity*.
                 1. To play a card, hover over it and use hotkey `P`. The card's resource cost will automatically be paid from the investigator's resources. If there are not enough resources to pay in full, an "obliged to spend" reminder is added to the game log.
             6. ***Activate** an ⮕-costed ability on an in-play card you control, an in-play encounter card at your location, a card in your threat area, the current act card, or the current agenda card.*
                 1. `TODO`
