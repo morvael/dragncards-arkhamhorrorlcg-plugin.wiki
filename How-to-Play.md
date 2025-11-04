@@ -45,7 +45,7 @@ RR: "Appendix III: Setting Up The Game"
     1. *Read the story text on act 1a.*
 13. **Place the scenario reference card next to the agenda deck.**
     1. This is automatically done by DragnCards during the scenario setup procedure.
-    2. Save the game with hotkey `Ctrl + S`. Repeat this saving whenever you'd like, but often.
+    2. Save the game with hotkey `Ctrl + S`. Repeat this whenever you'd like, but often.
 
 # Game Round
 
