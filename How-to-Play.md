@@ -36,9 +36,16 @@ RR: "Appendix III: Setting Up The Game"
         1. If you are multi-handing, `Sit` in each seat to resolve mulligans.
 9. **Read the scenario introduction...**
 10. **Perform the scenario setup instructions...**
+    1. This is automatically done by DragnCards during the [[scenario set procedures|3.-Scenario-setup-procedure]].
 11. **Set agenda deck.**
+    1. This is automatically done by DragnCards during the scenario setup procedures.
+    1. *Read the story text on agenda 1a.*
 12. **Set act deck.**
+    1. This is automatically done by DragnCards during the scenario setup procedures.
+    1. *Read the story text on act 1a.*
 13. **Place the scenario reference card next to the agenda deck.**
+    1. This is automatically done by DragnCards during the scenario setup procedures.
+    2. Save the game with hotkey `Ctrl + S`. Repeat this saving whenever you'd like, but often.
 
 # Game Round
 
