@@ -57,8 +57,10 @@ RR: "Appendix II: Timing and Gameplay"
     1. `TODO`
 2. **[2.0] Investigation phase**
     1. **[2.1] Investigation phase begins.**
-    2. **[2.2] Next investigator’s turn begins.** *The investigators may take their turns in any order.*
-    3. **[2.2.1] Investigator takes an action, if able.** *During his or her turn, an investigator is permitted to take three
+    2. **[PLAYER WINDOW]** *Players may use free triggered abilities.*
+    3. **[2.2] Next investigator’s turn begins.** *The investigators may take their turns in any order.*
+    4. **[PLAYER WINDOW]** *Players may use free triggered abilities.*
+    5. **[2.2.1] Investigator takes an action, if able.** *During his or her turn, an investigator is permitted to take three
 actions ... The three actions an investigator performs during his or her turn may be any of the [below], in any order, and may even be the same action three times in a row ... An investigator may end his or her turn early if there are no other actions he or she wishes to perform.
         1. ***Important:** When an investigator is engaged with one or more enemies and takes an action other than to **fight**, to **evade**, or to activate a **parley** or **resign** ability, each of those enemies makes an attack of opportunity against the investigator, in the order of the investigator’s choosing.*
             1. `TODO`
