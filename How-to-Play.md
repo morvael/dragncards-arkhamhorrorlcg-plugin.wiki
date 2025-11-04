@@ -14,14 +14,26 @@ RR: "Appendix III: Setting Up The Game"
     1. By default, DragnCards will set the first user in the game as the first player.
     2. In the top bar, click the `1st` dropdown next to the username to change the first player.
 4. **Assemble and shuffle the investigator decks.**
-    1. For prebuilt starter decks, use `Menu > Load > Load prebuilt deck > Starter Decks`.
-    2. For custom decks from ArkhamDB, use `Menu > Load > Load via URL`.
+    1. To load prebuilt starter decks, use `Menu > Load > Load prebuilt deck > Starter Decks`.
+    2. To load custom decks from ArkhamDB, use `Menu > Load > Load via URL`.
     3. If you are multi-handing, `Sit` in each seat and load that player's investigator deck.
-    4. To shuffle, click the player deck's bar menu (<img src="https://upload.wikimedia.org/wikipedia/commons/1/1c/Octicons-three-bars.svg" width="10">) and choose `Shuffle`.
+    4. DragnCards will automatically shuffle investigator decks before play begins.
+    5. To shuffle manually, click the player deck's bar menu (<img src="https://upload.wikimedia.org/wikipedia/commons/1/1c/Octicons-three-bars.svg" width="10">) and choose `Shuffle`.
 5. **Assemble token pool.**
+    1. In DragnCards, these are handled with token hotkeys.
+    2. To see a list of token hotkeys, and all other hotkeys, hold `<tab>`.
 6. **Assemble the chaos bag.**
+    1. To load a scenario, use `Menu > Load > Load prebuilt deck`.
+    2. DragnCards will prompt for starting physical and mental trauma for the current investigator.
+        1. If you are multi-handing, `Sit` in each seat to set trauma for each investigator.
+    3. DragnCards will prompt the lead investigator to set the scenario's difficulty.
+    4. DragnCards will automatically assemble the chaos bag, viewable with hotkey `B`.
 7. **Collect starting resources.**
+    1. This is automatically done by DragnCards after loading the scenario (above).
 8. **Draw opening hands.**
+    1. This is automatically done by DragnCards after loading the scenario (above).
+    2. The current player will be given the option to mulligan cards or not.
+        1. If you are multi-handing, `Sit` in each seat to resolve mulligans.
 9. **Read the scenario introduction...**
 10. **Perform the scenario setup instructions...**
 11. **Set agenda deck.**
