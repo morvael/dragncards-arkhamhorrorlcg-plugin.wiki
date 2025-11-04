@@ -56,6 +56,29 @@ RR: "Appendix II: Timing and Gameplay"
 1. **[1.0] Mythos phase**
     1. `TODO`
 2. **[2.0] Investigation phase**
+    1. **[2.1] Investigation phase begins.**
+    2. **[2.2] Next investigator’s turn begins.** *The investigators may take their turns in any order.*
+    3. **[2.2.1] Investigator takes an action, if able.** *During his or her turn, an investigator is permitted to take three
+actions. An action can be used to do one of the following:*
+        1. ***Investigate** your location.*
+            1. `TODO`
+        2. ***Move** to a connecting location.*
+            1. `TODO`
+        3. ***Draw** (draw 1 card).*
+            1. `TODO`
+        4. ***Resource** (gain 1 resource).*
+            1. `TODO`
+        5. ***Play** an asset or event card from your hand.*
+            1. `TODO`
+        6. ***Activate** an ⮕-costed ability on an in-play card you control, an in-play encounter card at your location, a card in your
+threat area, the current act card, or the current agenda card.*
+            1. `TODO`
+        7. ***Fight** an enemy at your location.*
+            1. `TODO`
+        8. ***Engage** an enemy at your location.*
+            1. `TODO`
+        9. *Attempt to **evade** an enemy engaged with you.*
+            1. `TODO`
     1. `TODO`
 3. **[3.0] Enemy phase**
     1. `TODO`
