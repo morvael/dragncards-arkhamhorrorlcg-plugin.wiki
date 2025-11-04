@@ -59,28 +59,36 @@ RR: "Appendix II: Timing and Gameplay"
     1. **[2.1] Investigation phase begins.**
     2. **[2.2] Next investigator’s turn begins.** *The investigators may take their turns in any order.*
     3. **[2.2.1] Investigator takes an action, if able.** *During his or her turn, an investigator is permitted to take three
-actions. An action can be used to do one of the following:*
-        1. ***Investigate** your location.*
+actions ... The three actions an investigator performs during his or her turn may be any of the [below], in any order, and may even be the same action three times in a row ... An investigator may end his or her turn early if there are no other actions he or she wishes to perform.
+        1. ***Important:** When an investigator is engaged with one or more enemies and takes an action other than to **fight**, to **evade**, or to activate a **parley** or **resign** ability, each of those enemies makes an attack of opportunity against the investigator, in the order of the investigator’s choosing.*
             1. `TODO`
-        2. ***Move** to a connecting location.*
-            1. `TODO`
-        3. ***Draw** (draw 1 card).*
-            1. `TODO`
-        4. ***Resource** (gain 1 resource).*
-            1. `TODO`
-        5. ***Play** an asset or event card from your hand.*
-            1. `TODO`
-        6. ***Activate** an ⮕-costed ability on an in-play card you control, an in-play encounter card at your location, a card in your
-threat area, the current act card, or the current agenda card.*
-            1. `TODO`
-        7. ***Fight** an enemy at your location.*
-            1. `TODO`
-        8. ***Engage** an enemy at your location.*
-            1. `TODO`
-        9. *Attempt to **evade** an enemy engaged with you.*
-            1. `TODO`
+        2. *An action can be used to do one of the following:*
+            1. ***Investigate** your location.*
+                1. `TODO`
+            2. ***Move** to a connecting location.*
+                1. `TODO`
+            3. ***Draw** (draw 1 card).*
+                1. `TODO`
+            4. ***Resource** (gain 1 resource).*
+                1. `TODO`
+            5. ***Play** an asset or event card from your hand.*
+                1. `TODO`
+            6. ***Activate** an ⮕-costed ability on an in-play card you control, an in-play encounter card at your location, a card in your threat area, the current act card, or the current agenda card.*
+                1. `TODO`
+            7. ***Fight** an enemy at your location.*
+                1. `TODO`
+            8. ***Engage** an enemy at your location.*
+                1. `TODO`
+            9. *Attempt to **evade** an enemy engaged with you.*
+                1. `TODO`
     1. `TODO`
 3. **[3.0] Enemy phase**
     1. `TODO`
 4. **[4.0] Upkeep phase**
     1. `TODO`
+
+# Skill Test Timing
+
+RR: "Appendix II: Timing and Gameplay"
+
+`TODO`
