@@ -99,7 +99,7 @@ actions ... The three actions an investigator performs during his or her turn ma
         2. If playing with multiple investigators, hover over the active investigator and end their turn with hotkey `I`.
             1. DragnCards will automatically flip the investigator's mini-card to the colorless side.
         3. If there are investigators who have yet to take a turn, you'll return to **[2.2]**.
-            4. Otherwise, use hotkey `ArrowDown` to move to the next phase.
+            1. Otherwise, use hotkey `ArrowDown` to move to the next phase.
     7. **[2.3] Investigation phase ends.**
 3. **[3.0] Enemy phase**
     1. `TODO`
