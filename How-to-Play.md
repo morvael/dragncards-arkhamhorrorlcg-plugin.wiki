@@ -72,6 +72,7 @@ RR: "Appendix II: Timing and Gameplay"
     5. **[1.4] Each investigator draws 1 encounter card.** *In player order, each investigator draws the top card of the encounter deck, resolves any revelation abilities on the card, and follows the instructions below based on the card’s type. Each time an investigator draws an encounter card, perform the following steps, in order:*
         1. *Draw the card from the encounter deck.*
             1. DragnCards will prompt, in player order, to draw an encounter card.
+                1. If multi-handing, Sit in each seat to draw 1 card for that investigator.
             2. To manually draw a card from the encounter deck, use `Q`.
         2. *Check for the peril keyword on the drawn card. (If the card has the peril keyword, the investigator who drew the card cannot confer with the other players. Those other players cannot play cards, trigger abilities, or commit cards to that investigator's skill test(s) while the peril encounter is resolving.)*
         3. *Resolve the revelation ability on the drawn card.*
