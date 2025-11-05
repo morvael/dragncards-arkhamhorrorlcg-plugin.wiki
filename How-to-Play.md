@@ -9,47 +9,47 @@ RR: "Appendix III: Setting Up The Game"
 1. **Choose investigators.**
     1. Set the player count with `Menu > Number of players`.
         1. If multi-handing, use the `Sit` button in the top bar to switch players.
-    2. Placing investigator cards is automatically done by DragnCards after loading investigator decks (below).
+    2. DragnCards automatically places investigator cards after loading investigator decks (below).
 2. **Take trauma damage/horror.**
-    1. This is prompted by DragnCards after loading a scenario (below).
+    1. DragnCards will prompt for starting physical and mental trauma after loading a scenario (below).
 3. **Choose ... the lead investigator.**
-    1. By default, DragnCards will set the first user in the game as the first player.
-    2. In the top bar, click the `1st` dropdown next to the username to change the first player.
+    1. DragnCards automatically sets the first user in the game as the first player.
+    2. In the top bar, click the `1st` dropdown next to a username to change the first player.
 4. **Assemble and shuffle the investigator decks.**
     1. To load prebuilt starter decks, use `Menu > Load > Load prebuilt deck > Starter Decks`.
     2. To load custom decks from ArkhamDB or arkham.build, use `Menu > Load > Load via URL`.
     3. If multi-handing, `Sit` in each seat and load that player's investigator deck.
-    4. DragnCards will automatically shuffle investigator decks before play begins.
+    4. DragnCards automatically shuffles investigator decks during the scenario setup procedure (below).
     5. To shuffle manually, click the player deck's bar menu (<img src="https://upload.wikimedia.org/wikipedia/commons/1/1c/Octicons-three-bars.svg" width="10">) and choose `Shuffle`.
 5. **Assemble token pool.**
-    1. In DragnCards, these are handled with token hotkeys.
+    1. DragnCards implements the token pool as token hotkeys.
     2. To see a list of token hotkeys, and all other hotkeys, hold `Tab`.
 6. **Assemble the chaos bag.**
     1. To load a scenario, use `Menu > Load > Load prebuilt deck`.
     2. DragnCards will prompt for starting physical and mental trauma for the current investigator.
         1. If multi-handing, `Sit` in each seat to set trauma for each investigator.
     3. DragnCards will prompt the lead investigator to set the scenario's difficulty.
-    4. DragnCards will automatically assemble the chaos bag, viewable with `B`.
+    4. DragnCards automatically assembles the chaos bag, viewable with `B`.
 7. **Collect starting resources.**
-    1. This is automatically done by DragnCards after loading the scenario (above).
+    1. DragnCards automatically sets starting resources after loading the scenario (above).
 8. **Draw opening hands.**
-    1. This is automatically done by DragnCards after loading the scenario (above).
+    1. DragnCards automaticallys draws opening hands after loading the scenario (above).
     2. The current player will be given the option to mulligan cards or not.
         1. If multi-handing, `Sit` in each seat to resolve mulligans.
 9. **Read the scenario introduction...**
 10. **Perform the scenario setup instructions...**
-    1. This is automatically done by DragnCards during the [[scenario setup procedure|3.-Scenario-setup-procedure]].
+    1. DragonCards automatically performs most [[scenario setup procedures|3.-Scenario-setup-procedure]].
 11. **Set agenda deck.**
-    1. This is automatically done by DragnCards during the scenario setup procedure.
-    1. *Read the story text on agenda 1a.*
+    1. DragonCards automatically sets the agenda deck during the scenario setup procedure.
+    2. *Read the story text on agenda 1a.*
 12. **Set act deck.**
-    1. This is automatically done by DragnCards during the scenario setup procedure.
-    1. *Read the story text on act 1a.*
+    1. DragonCards automatically sets the act deck during the scenario setup procedure (above).
+    2. *Read the story text on act 1a.*
 13. **Place the scenario reference card next to the agenda deck.**
-    1. This is automatically done by DragnCards during the scenario setup procedure.
+    1. DragonCards automatically does this during the during the scenario setup procedure (above).
     2. Save the game with `Ctrl + S`. Repeat this whenever you'd like, but often.
     3. To reveal a starting location, hover over the card and use `F` to flip it.
-        1. DragnCards will automatically place the correct number of clues.
+        1. DragnCards automatically places the correct number of clues.
 
 # Game Round
 
@@ -98,7 +98,7 @@ actions ... The three actions an investigator performs during his or her turn ma
     6. **[2.2.2] Investigator's turn ends.** 
         1. If playing solo, hover over your investigator and end your turn with `I`.
         2. If playing with multiple investigators, hover over the active investigator and end their turn with `I`.
-        3. DragnCards will automatically flip the investigator's mini card to the colorless side.
+        3. DragnCards automatically flips the investigator's mini card to the colorless side.
         4. If there are investigators who have yet to take a turn, DragnCards will return to **[2.2]**.
     7. **[2.3] Investigation phase ends.**
         1. Use `ArrowDown` to move to the next game step.
@@ -121,7 +121,7 @@ actions ... The three actions an investigator performs during his or her turn ma
     2. **[PLAYER WINDOW]** *Players may use free triggered abilities.*
         1. Use `ArrowDown` to move to the next game step.
     3. **[4.2] Reset actions.**
-        1. DragnCards will automatically flip investigator mini cards and reset action counters.
+        1. DragnCards automatically flips investigator mini cards and resets action counters.
         1. Use `ArrowDown` to move to the next game step.
     4. **[4.3] Ready exhausted cards.**
         1. `TODO`
