@@ -179,19 +179,17 @@ RR: "Appendix II: Timing and Gameplay"
 being tested, or a wild icon. The investigator performing this test gets +1 to his or her skill value during this test for each appropriate skill icon that is committed to this test. Cards that lack an appropriate skill icon may not be committed to a skill test. Do not pay a card's resource cost when committing it.*
     1. To commit a card to a skill test, use `J`.
     2. If multi-handing, `Sit` in each other seat to optionally commit a card.
-    3. Committed cards are placed in Limbo, next to the Scenario card, in the upper right.
+    3. Committed cards are placed in Limbo in the upper right, next to the scenario reference card.
     4. To calculate the current skill value, hover over the investigator and use `7`, `8`, `9`, or `0`.
 4. **[PLAYER WINDOW]** *Players may use free triggered abilities.*
 5. **ST.3 Reveal chaos token.** *The investigator performing the skill test reveals one chaos token at random from the chaos bag.*
     1. To reveal a chaos token, use `C`.
 6. **ST.4 Apply chaos symbol effect(s).** *Apply any effects initiated by the symbol on the revealed chaos token. Each of the following symbols indicates that an ability on the scenario reference card must initiate: skull, cultist, tablet, or elder thing. The elder sign symbol indicates that the elder sign ability on the investigator card belonging to the player performing the test must initiate. If none of the above symbols are revealed, or if the icon has no corresponding ability, this step completes with no effect.*
 7. **ST.5 Determine investigator's modified skill value.** *Start with the base skill (of the skill that matches the type of test that is resolving) of the investigator performing this test, and apply all active modifiers, including the appropriate icons that have been committed to this test, effects of the chaos token(s) revealed, and all active card abilities that are modifying the investigator's skill value.*
-8. **ST.6 Determine success/failure of skill test.**
-    1. *Compare the investigator's modified skill value to the difficulty of the skill test. If the investigator's skill value equals or exceeds the difficulty for this test (as indicated by the card or game mechanic invoking the test), the investigator succeeds at the test. If an investigator automatically succeeds at a test via a card ability, the total difficulty of that test is considered 0.*
-    2. *If the investigator’s skill value is less than the difficulty for this test, the investigator fails at the test. If an investigator automatically fails at a test via a card ability or revealing the autofail symbol, his or her total skill value for that test is considered 0.*
+    1. To calculate the current skill value, hover over the investigator and use `7`, `8`, `9`, or `0`.
+8. **ST.6 Determine success/failure of skill test.** *Compare the investigator's modified skill value to the difficulty of the skill test. If the investigator's skill value equals or exceeds the difficulty for this test (as indicated by the card or game mechanic invoking the test), the investigator succeeds at the test. If an investigator automatically succeeds at a test via a card ability, the total difficulty of that test is considered 0. If the investigator’s skill value is less than the difficulty for this test, the investigator fails at the test. If an investigator automatically fails at a test via a card ability or revealing the autofail symbol, his or her total skill value for that test is considered 0.*
 9. **ST.7 Apply skill test results.** *The card ability or game rule that initiated a skill test usually indicates the consequences of success and/or failure for that test. (Additionally, some other card abilities may contribute additional consequences, or modify existing consequences, at this time.) Resolve the appropriate consequences (based on the success or failure established during step ST.6) at this time. If there are multiple results to be applied during this step, the investigator performing the test applies those results in the order of his or her choice.*
     1. To place damage, use `4` on the top half of a card.
     1. To place horror, use `5` on the top half of a card.
-10. **ST.8 Skill test ends.** This step formalizes the end of this skill test. Discard all cards that were committed to this skill test, and return all revealed chaos tokens to the chaos bag.
-
-`TODO`
+10. **ST.8 Skill test ends.** *This step formalizes the end of this skill test. Discard all cards that were committed to this skill test, and return all revealed chaos tokens to the chaos bag.*
+    1. To discard committed cards and return the chaos token, use `Shift + P`.
