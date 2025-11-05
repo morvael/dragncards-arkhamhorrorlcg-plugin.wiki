@@ -69,8 +69,14 @@ RR: "Appendix II: Timing and Gameplay"
         3. To manually turn the current agenda over, use `F`.
         4. To manually advance the current agenda, use `G`.
         3. Use `ArrowDown` to move to the next game step.
-    5. **[1.4] Each investigator draws 1 encounter card.**
-        1. `TODO`
+    5. **[1.4] Each investigator draws 1 encounter card.** *In player order, each investigator draws the top card of the encounter deck, resolves any revelation abilities on the card, and follows the instructions below based on the card’s type. Each time an investigator draws an encounter card, perform the following steps, in order:*
+        1. *Draw the card from the encounter deck.*
+            1. DragnCards will prompt, in player order, to draw an encounter card.
+            2. To manually draw a card from the encounter deck, use `Q`.
+        2. *Check for the peril keyword on the drawn card. (If the card has the peril keyword, the investigator who drew the card cannot confer with the other players. Those other players cannot play cards, trigger abilities, or commit cards to that investigator's skill test(s) while the peril encounter is resolving.)*
+        3. *Resolve the revelation ability on the drawn card.*
+        4. `TODO`
+        5. `TODO`
     6. **[PLAYER WINDOW]** *Players may use free triggered abilities.*
         1. Use `ArrowDown` to move to the next game step.
     7. **[1.5] Mythos phase ends.**
