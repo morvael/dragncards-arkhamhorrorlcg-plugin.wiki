@@ -99,7 +99,7 @@ actions ... The three actions an investigator performs during his or her turn ma
         1. If playing solo, hover over your investigator and end your turn with `I`.
         2. If playing with multiple investigators, hover over the active investigator and end their turn with `I`.
         3. DragnCards automatically flips the investigator's mini card to the colorless side.
-        4. If there are investigators who have yet to take a turn, DragnCards will return to **[2.2]**.
+        4. DragnCards will return to **[2.2]** if there are investigators who have yet to take a turn.
     7. **[2.3] Investigation phase ends.**
         1. Use `ArrowDown` to move to the next game step.
 3. **[3.0] Enemy phase**
@@ -133,11 +133,14 @@ actions ... The three actions an investigator performs during his or her turn ma
             1. If multi-handing, `Sit` in each seat to draw 1 card for that investigator.
         2. DragnCards will prompt, in player order, if it should automatically gain 1 resource for that investigator.
             1. If multi-handing, `Sit` in each seat to gain 1 resource for that investigator.
-        1. `TODO`
+        3. Use `ArrowDown` to move to the next game step.
     6. **[4.5] Each investigator checks hand size.**
-        1. `TODO`
+        1. DragnCards will prompt, in player order, if an investigator needs to discard down to 8.
+            1. If multi-handing, `Sit` in each seat to check hand size and discard down to 8.
+        2. Use `ArrowDown` to move to the next game step.
     7. **[4.6] Upkeep phase ends.**
-        1. `TODO`
+        1. Use `ArrowDown` to move to the next game step.
+        2. DragnCards will advance the round counter and return to **[1.0]**.
 
 # Skill Test Timing
 
