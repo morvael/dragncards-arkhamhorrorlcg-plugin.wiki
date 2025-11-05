@@ -182,7 +182,7 @@ being tested, or a wild icon. The investigator performing this test gets +1 to h
     3. Committed cards are placed in Limbo in the upper right, next to the scenario reference card.
     4. To calculate the current skill value, hover over the investigator and use `7`, `8`, `9`, or `0`.
 4. **[PLAYER WINDOW]** *Players may use free triggered abilities.*
-5. **ST.3 Reveal chaos token.** *The investigator performing the skill test reveals one chaos token at random from the chaos bag.*
+5. **ST.3 Reveal chaos token.** *The investigator performing the test reveals one chaos token at random from the chaos bag.*
     1. To reveal a chaos token, use `C`.
 6. **ST.4 Apply chaos symbol effect(s).** *Apply any effects initiated by the symbol on the revealed chaos token. Each of the following symbols indicates that an ability on the scenario reference card must initiate: skull, cultist, tablet, or elder thing. The elder sign symbol indicates that the elder sign ability on the investigator card belonging to the player performing the test must initiate. If none of the above symbols are revealed, or if the icon has no corresponding ability, this step completes with no effect.*
 7. **ST.5 Determine investigator's modified skill value.** *Start with the base skill (of the skill that matches the type of test that is resolving) of the investigator performing this test, and apply all active modifiers, including the appropriate icons that have been committed to this test, effects of the chaos token(s) revealed, and all active card abilities that are modifying the investigator's skill value.*
