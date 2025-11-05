@@ -65,8 +65,9 @@ RR: "Appendix II: Timing and Gameplay"
     3. **[2.2] Next investigator’s turn begins.** *The investigators may take their turns in any order.*
         1. If playing solo, your investigator's turn will automatically begin.
         2. If playing with multiple investigators, hover over an investigator and start their turn with `I`.
-            1. The last investigator's turn will automatically start once the previous investigator's turn ends.
-            2. Starting/ending turns is optional if you disable "Loop until investigators done" (`Shift + Tab`).
+            1. If multi-handing, `Sit` in the current investigator's seat to play their turn.
+            2. The last investigator's turn will automatically start once the previous investigator's turn ends.
+            3. Starting/ending turns is optional if you disable "Loop until investigators done" (`Shift + Tab`).
         3. Use `ArrowDown` to move to the next game step.
     4. **[PLAYER WINDOW]** *Players may use free triggered abilities.*
         1. Use `ArrowDown` to move to the next game step.
@@ -99,10 +100,21 @@ actions ... The three actions an investigator performs during his or her turn ma
         2. If playing with multiple investigators, hover over the active investigator and end their turn with `I`.
         3. DragnCards will automatically flip the investigator's mini-card to the colorless side.
         4. If there are investigators who have yet to take a turn, DragnCards will return to **[2.2]**.
-            1. Otherwise (`TODO`), use `ArrowDown` to move to the next game step.
     7. **[2.3] Investigation phase ends.**
+        1. Use `ArrowDown` to move to the next game step.
 3. **[3.0] Enemy phase**
-    1. `TODO`
+    1. **[3.1] Enemy phase begins.**
+        1. `TODO`
+    2. **[3.2] Hunter enemies move.**
+        1. `TODO`
+    3. **[PLAYER WINDOW]** *Players may use free triggered abilities.*
+        1. Use `ArrowDown` to move to the next game step.
+    4. **[3.3] Next investigator resolves engaged enemy attacks.**
+        1. `TODO`
+    5. **[PLAYER WINDOW]** *Players may use free triggered abilities.*
+        1. Use `ArrowDown` to move to the next game step.
+    6. **[3.4] Enemy phase ends.**
+        1. `TODO`
 4. **[4.0] Upkeep phase**
     1. `TODO`
 
