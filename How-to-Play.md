@@ -76,12 +76,17 @@ RR: "Appendix II: Timing and Gameplay"
             2. To manually draw a card from the encounter deck, use `Q`.
         2. *Check for the peril keyword on the drawn card. (If the card has the peril keyword, the investigator who drew the card cannot confer with the other players. Those other players cannot play cards, trigger abilities, or commit cards to that investigator's skill test(s) while the peril encounter is resolving.)*
         3. *Resolve the revelation ability on the drawn card.*
-        4. `TODO`
-        5. `TODO`
+            1. To put a card into play, use `P`.
+        4. *If the card is an **enemy**, spawn it following any spawn instruction the card bears. (A spawn instruction is any text bearing a "spawn" precursor.) If the encountered enemy has no spawn instruction, the enemy spawns engaged with the investigator encountering the
+card and is placed in that investigator’s threat area. If the card is a **treachery**, place the card in the encounter discard pile unless otherwise instructed by the ability.*
+            1. `TODO`
+            2. To discard a treachery card, use `X`.
+        5. *If the drawn card has the surge keyword, the investigator must draw another card. Restart this process at step 1.4.a.*
+        6. Once all investigators are done, use `ArrowDown` to move to the next game step.
     6. **[PLAYER WINDOW]** *Players may use free triggered abilities.*
         1. Use `ArrowDown` to move to the next game step.
     7. **[1.5] Mythos phase ends.**
-        1. `TODO`
+        1. Use `ArrowDown` to move to the next game step.
 2. **[2.0] Investigation phase**
     1. **[2.1] Investigation phase begins.**
         1. Use `ArrowDown` to move to the next phase.
@@ -125,6 +130,7 @@ actions ... The three actions an investigator performs during his or her turn ma
         2. If playing with multiple investigators, hover over the active investigator and end their turn with `I`.
         3. DragnCards automatically flips the investigator's mini card to the colorless side.
         4. DragnCards will return to **[2.2]** if there are investigators who have yet to take a turn.
+        5. Once all investigators are done, use `ArrowDown` to move to the next game step.
     7. **[2.3] Investigation phase ends.**
         1. Use `ArrowDown` to move to the next game step.
 3. **[3.0] Enemy phase**
@@ -159,12 +165,12 @@ actions ... The three actions an investigator performs during his or her turn ma
             1. If multi-handing, `Sit` in each seat to gain 1 resource for that investigator.
         3. To manually draw 1 card, use `W`.
         4. To manually gain a resource, use `=` or `+`.
-        5. Use `ArrowDown` to move to the next game step.
+        5. Once all investigators are done, use `ArrowDown` to move to the next game step.
     6. **[4.5] Each investigator checks hand size.**
         1. DragnCards will prompt, in player order, if an investigator needs to discard down to 8.
             1. If multi-handing, `Sit` in each seat to check hand size and discard down to 8.
         2. To manually discard a card, use `X`.
-        3. Use `ArrowDown` to move to the next game step.
+        3. Once all investigators are done, use `ArrowDown` to move to the next game step.
     7. **[4.6] Upkeep phase ends.**
         1. Use `ArrowDown` to move to the next game step.
         2. DragnCards will advance the round counter and return to **[1.0]**.
