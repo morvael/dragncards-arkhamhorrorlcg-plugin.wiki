@@ -56,7 +56,19 @@ RR: "Appendix III: Setting Up The Game"
 RR: "Appendix II: Timing and Gameplay"
 
 1. **[1.0] Mythos phase**
-    1. `TODO`
+    1. ***During the first round of the game, skip the mythos phase.***
+    2. **[1.1] Round begins. Mythos phase begins.**
+        1. `TODO`
+    3. **[1.2] Place 1 doom on the current agenda.**
+        1. `TODO`
+    4. **[1.3] Check doom threshold.
+        1. `TODO`
+    5. **[1.4] Each investigator draws 1 encounter card.**
+        1. `TODO`
+    6. **[PLAYER WINDOW]** *Players may use free triggered abilities.*
+        1. Use `ArrowDown` to move to the next game step.
+    7. **[1.5] Mythos phase ends.**
+        1. `TODO`
 2. **[2.0] Investigation phase**
     1. **[2.1] Investigation phase begins.**
         1. Use `ArrowDown` to move to the next phase.
