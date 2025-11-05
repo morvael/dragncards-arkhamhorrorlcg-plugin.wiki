@@ -69,7 +69,7 @@ RR: "Appendix II: Timing and Gameplay"
         3. To manually turn the current agenda over, use `F`.
         4. To manually advance the current agenda, use `G`.
         3. Use `ArrowDown` to move to the next game step.
-    5. **[1.4] Each investigator draws 1 encounter card.** *In player order, each investigator draws the top card of the encounter deck, resolves any revelation abilities on the card, and follows the instructions below based on the card’s type. Each time an investigator draws an encounter card, perform the following steps, in order:*
+    5. **[1.4] Each investigator draws 1 encounter card.** *In player order, each investigator draws the top card of the encounter deck, resolves any revelation abilities on the card, and follows the instructions below based on the card's type. Each time an investigator draws an encounter card, perform the following steps, in order:*
         1. *Draw the card from the encounter deck.*
             1. DragnCards will prompt, in player order, to draw an encounter card.
                 1. If multi-handing, `Sit` in each seat to draw an encounter card for that investigator.
@@ -87,7 +87,7 @@ RR: "Appendix II: Timing and Gameplay"
         1. Use `ArrowDown` to move to the next phase.
     2. **[PLAYER WINDOW]** *Players may use free triggered abilities.*
         1. Use `ArrowDown` to move to the next game step.
-    3. **[2.2] Next investigator’s turn begins.** *The investigators may take their turns in any order.*
+    3. **[2.2] Next investigator's turn begins.** *The investigators may take their turns in any order.*
         1. If playing solo, your investigator's turn will automatically begin.
         2. If playing with multiple investigators, hover over an investigator and start their turn with `I`.
             1. If multi-handing, `Sit` in the current investigator's seat to play their turn.
@@ -98,7 +98,7 @@ RR: "Appendix II: Timing and Gameplay"
         1. Use `ArrowDown` to move to the next game step.
     5. **[2.2.1] Investigator takes an action, if able.** *During his or her turn, an investigator is permitted to take three
 actions ... The three actions an investigator performs during his or her turn may be any of the [below], in any order, and may even be the same action three times in a row ... An investigator may end his or her turn early if there are no other actions he or she wishes to perform.*
-        1. ***Important:** When an investigator is engaged with one or more enemies and takes an action other than to **fight**, to **evade**, or to activate a **parley** or **resign** ability, each of those enemies makes an attack of opportunity against the investigator, in the order of the investigator’s choosing.*
+        1. ***Important:** When an investigator is engaged with one or more enemies and takes an action other than to **fight**, to **evade**, or to activate a **parley** or **resign** ability, each of those enemies makes an attack of opportunity against the investigator, in the order of the investigator's choosing.*
             1. `TODO`
         2. To indicate you are taking an action, use `.` or `>`. This will leave a note in the game log and increase the action counter in the top bar. *An action can be used to do one of the following:*
             1. ***Investigate** your location.*
@@ -172,5 +172,26 @@ actions ... The three actions an investigator performs during his or her turn ma
 # Skill Test Timing
 
 RR: "Appendix II: Timing and Gameplay"
+
+1. **ST.1 Determine skill type of test. Skill test of that type begins.** *This step formalizes the beginning of a skill test. There are four types of skill tests: willpower tests, intellect tests, combat tests, and agility tests. The card ability or game rule determines which type of test is necessary, and thereby a test of that type begins.*
+2. **[PLAYER WINDOW]** *Players may use free triggered abilities.*
+3. **ST.2 Commit cards from hand to skill test.** *The investigator performing the skill test may commit any number of cards with an appropriate skill icon from his or her hand to this test. Each other investigator at the same location as the investigator performing the skill test may commit one card with an appropriate skill icon to this test. An appropriate skill icon is either one that matches the skill
+being tested, or a wild icon. The investigator performing this test gets +1 to his or her skill value during this test for each appropriate skill icon that is committed to this test. Cards that lack an appropriate skill icon may not be committed to a skill test. Do not pay a card's resource cost when committing it.*
+    1. To commit a card to a skill test, use `J`.
+    2. If multi-handing, `Sit` in each other seat to optionally commit a card.
+    3. Committed cards are placed in Limbo, next to the Scenario card, in the upper right.
+    4. To calculate the current skill value, hover over the investigator and use `7`, `8`, `9`, or `0`.
+4. **[PLAYER WINDOW]** *Players may use free triggered abilities.*
+5. **ST.3 Reveal chaos token.** *The investigator performing the skill test reveals one chaos token at random from the chaos bag.*
+    1. To reveal a chaos token, use `C`.
+6. **ST.4 Apply chaos symbol effect(s).** *Apply any effects initiated by the symbol on the revealed chaos token. Each of the following symbols indicates that an ability on the scenario reference card must initiate: skull, cultist, tablet, or elder thing. The elder sign symbol indicates that the elder sign ability on the investigator card belonging to the player performing the test must initiate. If none of the above symbols are revealed, or if the icon has no corresponding ability, this step completes with no effect.*
+7. **ST.5 Determine investigator's modified skill value.** *Start with the base skill (of the skill that matches the type of test that is resolving) of the investigator performing this test, and apply all active modifiers, including the appropriate icons that have been committed to this test, effects of the chaos token(s) revealed, and all active card abilities that are modifying the investigator's skill value.*
+8. **ST.6 Determine success/failure of skill test.**
+    1. *Compare the investigator's modified skill value to the difficulty of the skill test. If the investigator's skill value equals or exceeds the difficulty for this test (as indicated by the card or game mechanic invoking the test), the investigator succeeds at the test. If an investigator automatically succeeds at a test via a card ability, the total difficulty of that test is considered 0.*
+    2. *If the investigator’s skill value is less than the difficulty for this test, the investigator fails at the test. If an investigator automatically fails at a test via a card ability or revealing the autofail symbol, his or her total skill value for that test is considered 0.*
+9. **ST.7 Apply skill test results.** *The card ability or game rule that initiated a skill test usually indicates the consequences of success and/or failure for that test. (Additionally, some other card abilities may contribute additional consequences, or modify existing consequences, at this time.) Resolve the appropriate consequences (based on the success or failure established during step ST.6) at this time. If there are multiple results to be applied during this step, the investigator performing the test applies those results in the order of his or her choice.*
+    1. To place damage, use `4` on the top half of a card.
+    1. To place horror, use `5` on the top half of a card.
+10. **ST.8 Skill test ends.** This step formalizes the end of this skill test. Discard all cards that were committed to this skill test, and return all revealed chaos tokens to the chaos bag.
 
 `TODO`
