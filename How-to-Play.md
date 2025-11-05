@@ -117,7 +117,6 @@ actions ... The three actions an investigator performs during his or her turn ma
         1. `TODO`
 4. **[4.0] Upkeep phase**
     1. **[4.1] Upkeep phase begins.**
-        1. The lead investigator should initiate each step of the Upkeep phase.
         1. Use `ArrowDown` to move to the next game step.
     2. **[PLAYER WINDOW]** *Players may use free triggered abilities.*
         1. Use `ArrowDown` to move to the next game step.
