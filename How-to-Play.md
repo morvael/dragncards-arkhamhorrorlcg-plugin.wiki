@@ -58,11 +58,17 @@ RR: "Appendix II: Timing and Gameplay"
 1. **[1.0] Mythos phase**
     1. ***During the first round of the game, skip the mythos phase.***
     2. **[1.1] Round begins. Mythos phase begins.**
-        1. `TODO`
+        1. Use `ArrowDown` to move to the next game step.
     3. **[1.2] Place 1 doom on the current agenda.**
-        1. `TODO`
-    4. **[1.3] Check doom threshold.**
-        1. `TODO`
+        1. DragnCards will prompt if it should automatically place 1 doom on the current agenda.
+        2. To manually place 1 doom, use `3` on the top half of a card.
+        3. Use `ArrowDown` to move to the next game step.
+    4. **[1.3] Check doom threshold.** *Compare the total number of doom in play (on the current agenda and on each other card in play) with the doom threshold of the current agenda. If the value of doom in play equals or exceeds the doom threshold of the current agenda, the agenda deck advances. When the agenda deck advances, remove all doom from play, returning them to the token pool. Turn the current agenda over, read the story text, and follow any advancement instructions. Unless otherwise directed by the advancement instructions, the front side of the next sequential agenda card becomes the new current agenda, and the advancing agenda is simultaneously removed from the game.* 
+        1. DragnCards will prompt if it should automatically advance the agenda deck.
+        2. To manually remove 1 doom, use `3` on the bottom half of a card.
+        3. To manually turn the current agenda over, use `F`.
+        4. To manually advance the current agenda, use `G`.
+        3. Use `ArrowDown` to move to the next game step.
     5. **[1.4] Each investigator draws 1 encounter card.**
         1. `TODO`
     6. **[PLAYER WINDOW]** *Players may use free triggered abilities.*
@@ -144,11 +150,14 @@ actions ... The three actions an investigator performs during his or her turn ma
             1. If multi-handing, `Sit` in each seat to draw 1 card for that investigator.
         2. DragnCards will prompt, in player order, if it should automatically gain 1 resource for that investigator.
             1. If multi-handing, `Sit` in each seat to gain 1 resource for that investigator.
-        3. Use `ArrowDown` to move to the next game step.
+        3. To manually draw 1 card, use `W`.
+        4. To manually gain a resource, use `=` or `+`.
+        5. Use `ArrowDown` to move to the next game step.
     6. **[4.5] Each investigator checks hand size.**
         1. DragnCards will prompt, in player order, if an investigator needs to discard down to 8.
             1. If multi-handing, `Sit` in each seat to check hand size and discard down to 8.
-        2. Use `ArrowDown` to move to the next game step.
+        2. To manually discard a card, use `X`.
+        3. Use `ArrowDown` to move to the next game step.
     7. **[4.6] Upkeep phase ends.**
         1. Use `ArrowDown` to move to the next game step.
         2. DragnCards will advance the round counter and return to **[1.0]**.
