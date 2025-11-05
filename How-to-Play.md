@@ -98,13 +98,13 @@ actions ... The three actions an investigator performs during his or her turn ma
     6. **[2.2.2] Investigator's turn ends.** 
         1. If playing solo, hover over your investigator and end your turn with `I`.
         2. If playing with multiple investigators, hover over the active investigator and end their turn with `I`.
-        3. DragnCards will automatically flip the investigator's mini-card to the colorless side.
+        3. DragnCards will automatically flip the investigator's mini card to the colorless side.
         4. If there are investigators who have yet to take a turn, DragnCards will return to **[2.2]**.
     7. **[2.3] Investigation phase ends.**
         1. Use `ArrowDown` to move to the next game step.
 3. **[3.0] Enemy phase**
     1. **[3.1] Enemy phase begins.**
-        1. `TODO`
+        1. Use `ArrowDown` to move to the next game step.
     2. **[3.2] Hunter enemies move.**
         1. `TODO`
     3. **[PLAYER WINDOW]** *Players may use free triggered abilities.*
@@ -116,7 +116,21 @@ actions ... The three actions an investigator performs during his or her turn ma
     6. **[3.4] Enemy phase ends.**
         1. `TODO`
 4. **[4.0] Upkeep phase**
-    1. `TODO`
+    1. **[4.1] Upkeep phase begins.**
+        1. Use `ArrowDown` to move to the next game step.
+    2. **[PLAYER WINDOW]** *Players may use free triggered abilities.*
+        1. Use `ArrowDown` to move to the next game step.
+    3. **[4.2] Reset actions.**
+        1. DragnCards will automatically flip investigator mini cards and reset action counters.
+        1. Use `ArrowDown` to move to the next game step.
+    4. **[4.3] Ready exhausted cards.**
+        1. `TODO`
+    5. **[4.4] Each investigator draws 1 card and gains 1 resource.**
+        1. `TODO`
+    6. **[4.5] Each investigator checks hand size.**
+        1. `TODO`
+    7. **[4.6] Upkeep phase ends.**
+        1. `TODO`
 
 # Skill Test Timing
 
