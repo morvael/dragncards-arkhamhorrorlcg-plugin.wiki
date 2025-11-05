@@ -61,7 +61,7 @@ RR: "Appendix II: Timing and Gameplay"
         1. `TODO`
     3. **[1.2] Place 1 doom on the current agenda.**
         1. `TODO`
-    4. **[1.3] Check doom threshold.
+    4. **[1.3] Check doom threshold.**
         1. `TODO`
     5. **[1.4] Each investigator draws 1 encounter card.**
         1. `TODO`
