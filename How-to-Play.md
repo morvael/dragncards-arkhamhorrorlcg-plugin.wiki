@@ -110,7 +110,7 @@ actions ... The three actions an investigator performs during his or her turn ma
             1. ***Investigate** your location ... Each time an investigator takes this action, he or she makes an intellect test against the shroud value of that location. If the test is successful, the investigator has succeeded in investigating the location, he or she discovers one clue at the location. (This occurs during step 7 of the skill test, per ST.7 Apply skill test results.) Any time an investigator discovers a clue from a location, that player takes the clue from the location and places it on his or her investigator card, under his or her control.*
                 1. Click the location and "Attempt to investigate".
                 2. To make a skill test, see [Skill Tests](#skill-tests).
-                3. To move a clue from the location to the investigator, use `'`.
+                3. To move a clue from a location to the investigator, use `'`.
             2. ***Move** to a connecting location.*
                 1. `TODO`
             3. ***Draw** (draw 1 card).*
@@ -198,6 +198,7 @@ being tested, or a wild icon. The investigator performing this test gets +1 to h
 8. **ST.6 Determine success/failure of skill test.** *Compare the investigator's modified skill value to the difficulty of the skill test. If the investigator's skill value equals or exceeds the difficulty for this test (as indicated by the card or game mechanic invoking the test), the investigator succeeds at the test. If an investigator automatically succeeds at a test via a card ability, the total difficulty of that test is considered 0. If the investigator’s skill value is less than the difficulty for this test, the investigator fails at the test. If an investigator automatically fails at a test via a card ability or revealing the autofail symbol, his or her total skill value for that test is considered 0.*
 9. **ST.7 Apply skill test results.** *The card ability or game rule that initiated a skill test usually indicates the consequences of success and/or failure for that test. (Additionally, some other card abilities may contribute additional consequences, or modify existing consequences, at this time.) Resolve the appropriate consequences (based on the success or failure established during step ST.6) at this time. If there are multiple results to be applied during this step, the investigator performing the test applies those results in the order of his or her choice.*
     1. To place damage, use `4` on the top half of a card.
-    1. To place horror, use `5` on the top half of a card.
+    2. To place horror, use `5` on the top half of a card.
+    3. To move a clue from a location to the investigator, use `'`.
 10. **ST.8 Skill test ends.** *This step formalizes the end of this skill test. Discard all cards that were committed to this skill test, and return all revealed chaos tokens to the chaos bag.*
     1. To discard committed cards and return the chaos token, use `Shift + P`.
