@@ -112,7 +112,7 @@ actions ... The three actions an investigator performs during his or her turn ma
             2. ***Move** to a connecting location.*
                 1. `TODO`
             3. ***Draw** (draw 1 card).*
-                1. `TODO`
+                1. To draw a card, use `W`.
             4. ***Resource** (gain 1 resource).*
                 1. To gain a resource, use `=` or `+`.
             5. ***Play** an asset or event card from your hand.*
@@ -164,7 +164,7 @@ actions ... The three actions an investigator performs during his or her turn ma
             1. If multi-handing, `Sit` in each seat to draw 1 card for that investigator.
         2. DragnCards will prompt, in player order, if it should automatically gain 1 resource for that investigator.
             1. If multi-handing, `Sit` in each seat to gain 1 resource for that investigator.
-        3. To manually draw 1 card, use `W`.
+        3. To manually draw a card, use `W`.
         4. To manually gain a resource, use `=` or `+`.
         5. Once all investigators are done, use `ArrowDown` to move to the next game step.
     6. **[4.5] Each investigator checks hand size.**
