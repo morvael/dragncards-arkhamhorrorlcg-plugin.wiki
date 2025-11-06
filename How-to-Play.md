@@ -82,7 +82,7 @@ RR: "Appendix II: Timing and Gameplay"
 card and is placed in that investigator’s threat area. If the card is a **treachery**, place the card in the encounter discard pile unless otherwise instructed by the ability.*
             1. `TODO`
             2. To discard a treachery card, use `X`.
-        5. *If the drawn card has the surge keyword, the investigator must draw another card.* Restart at 1.4.a.
+        5. *If the drawn card has the surge keyword, the investigator must draw another card.* Return to **[1.4]**.a.
         6. Once all investigators are done, use `ArrowDown` to move to the next game step.
     6. **[PLAYER WINDOW]** *Players may use free triggered abilities.*
         1. Use `ArrowDown` to move to the next game step.
@@ -117,7 +117,7 @@ actions ... The three actions an investigator performs during his or her turn ma
                 1. To gain a resource, use `=` or `+`.
             5. ***Play** an asset or event card from your hand.*
                 1. (RR: "Fast":) *A fast card does not cost an action to be played and is not played using the "Play" action ... Because fast cards do not cost actions to play, they do not provoke attacks of opportunity*. `TODO`
-                1. To play a card, hover over it and use `P`. The card's resource cost will automatically be paid from the investigator's resources. If there are not enough resources to pay in full, an "obliged to spend" reminder is added to the game log.
+                1. To play a card, use `P`. The card's resource cost will automatically be paid from the investigator's resources. If there are not enough resources to pay in full, an "obliged to spend" reminder is added to the game log.
             6. ***Activate** an ⮕-costed ability on an in-play card you control, an in-play encounter card at your location, a card in your threat area, the current act card, or the current agenda card.*
                 1. To exhaust a card, use `E`.
             7. ***Fight** an enemy at your location.*
