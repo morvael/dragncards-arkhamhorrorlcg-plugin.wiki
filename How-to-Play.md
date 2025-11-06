@@ -82,7 +82,7 @@ RR: "Appendix II: Timing and Gameplay"
 card and is placed in that investigator’s threat area. If the card is a **treachery**, place the card in the encounter discard pile unless otherwise instructed by the ability.*
             1. `TODO`
             2. To discard a treachery card, use `X`.
-        5. *If the drawn card has the surge keyword, the investigator must draw another card. Restart at 1.4.a.*
+        5. *If the drawn card has the surge keyword, the investigator must draw another card.* Restart at 1.4.a.
         6. Once all investigators are done, use `ArrowDown` to move to the next game step.
     6. **[PLAYER WINDOW]** *Players may use free triggered abilities.*
         1. Use `ArrowDown` to move to the next game step.
