@@ -131,8 +131,10 @@ actions ... The three actions an investigator performs during his or her turn ma
         1. If playing solo, hover over your investigator and end your turn with `I`.
         2. If playing with multiple investigators, hover over the active investigator and end their turn with `I`.
         3. DragnCards automatically flips the investigator's mini card to the colorless side.
-        4. DragnCards will return to **[2.2]** if there are investigators who have yet to take a turn.
-        5. Once all investigators are done, DragnCards automatically moves to **[2.3]**.
+        4. If "Loop until investigators done" (Shift + Tab) is enabled, then:
+            1. DragnCards will return to **[2.2]** if there are investigators who have yet to take a turn.
+            2. Once all investigators are done, DragnCards automatically moves to **[2.3]**.
+        5. Use `ArrowDown` to move to the next game step.
     7. **[2.3] Investigation phase ends.**
         1. Use `ArrowDown` to move to the next game step.
 3. **[3.0] Enemy phase**
