@@ -201,4 +201,4 @@ being tested, or a wild icon. The investigator performing this test gets +1 to h
     2. To place horror, use `5` on the top half of a card.
     3. To move a clue from a location to the investigator, use `'`.
 10. **ST.8 Skill test ends.** *This step formalizes the end of this skill test. Discard all cards that were committed to this skill test, and return all revealed chaos tokens to the chaos bag.*
-    1. To discard committed cards and return the chaos token, use `Shift + P`.
+    1. To discard committed cards and return the chaos token, use `Shift + X`.
