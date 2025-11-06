@@ -107,25 +107,25 @@ actions ... The three actions an investigator performs during his or her turn ma
         1. ***Important:** When an investigator is engaged with one or more enemies and takes an action other than to **fight**, to **evade**, or to activate a **parley** or **resign** ability, each of those enemies makes an attack of opportunity against the investigator, in the order of the investigator's choosing.*
             1. `TODO`
         2. To indicate you are taking an action, use `.` or `>`. This will leave a note in the game log and increase the action counter in the top bar. *An action can be used to do one of the following:*
-            1. ***Investigate** your location ... Each time an investigator takes this action, he or she makes an intellect test against the shroud value of that location. If the test is successful, the investigator has succeeded in investigating the location, he or she discovers one clue at the location. (This occurs during step ST.7 of the skill test.) Any time an investigator discovers a clue from a location, that player takes the clue from the location and places it on his or her investigator card, under his or her control.*
+            1. **Investigate** your location. *Each time an investigator takes this action, he or she makes an intellect test against the shroud value of that location. If the test is successful, the investigator has succeeded in investigating the location, he or she discovers one clue at the location. (This occurs during step ST.7 of the skill test.) Any time an investigator discovers a clue from a location, that player takes the clue from the location and places it on his or her investigator card, under his or her control.*
                 1. Click the location and "Attempt to investigate".
                 2. To make a skill test, see [Skill Tests](#skill-tests).
                 3. To move a clue from a location to the investigator, use `'`.
-            2. ***Move** to a connecting location.*
+            2. **Move** to a connecting location.
                 1. `TODO`
-            3. ***Draw** (draw 1 card).*
+            3. **Draw** (draw 1 card).
                 1. To draw a card, use `W`.
-            4. ***Resource** (gain 1 resource).*
+            4. **Resource** (gain 1 resource).
                 1. To gain a resource, use `=` or `+`.
-            5. ***Play** an asset or event card from your hand.*
+            5. **Play** an asset or event card from your hand.
                 1. To play a card, use `P`. The card's resource cost will automatically be paid from the investigator's resources. If there are not enough resources to pay in full, an "obliged to spend" reminder is added to the game log.
-            6. ***Activate** an ⮕-costed ability on an in-play card you control, an in-play encounter card at your location, a card in your threat area, the current act card, or the current agenda card.*
+            6. **Activate** an ⮕-costed ability on an in-play card you control, an in-play encounter card at your location, a card in your threat area, the current act card, or the current agenda card.
                 1. To exhaust a card, use `E`.
-            7. ***Fight** an enemy at your location.*
+            7. **Fight** an enemy at your location.
                 1. `TODO`
-            8. ***Engage** an enemy at your location.*
+            8. **Engage** an enemy at your location.
                 1. `TODO`
-            9. *Attempt to **evade** an enemy engaged with you.*
+            9. Attempt to **evade** an enemy engaged with you.
                 1. `TODO`
     6. **[2.2.2] Investigator's turn ends.** 
         1. If playing solo, hover over your investigator and end your turn with `I`.
