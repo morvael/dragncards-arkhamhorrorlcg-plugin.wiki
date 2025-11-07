@@ -78,6 +78,7 @@ RR: "Appendix II: Timing and Gameplay"
         3. *Resolve the revelation ability on the drawn card.*
             1. To put a card into play, use `P`.
             2. To make a skill test, see [Skill Tests](#skill-tests).
+            3. To advance the current agenda, use `G`.
         4. *If the card is an **enemy**, spawn it following any spawn instruction the card bears. (A spawn instruction is any text bearing a "spawn" precursor.) If the encountered enemy has no spawn instruction, the enemy spawns engaged with the investigator encountering the
 card and is placed in that investigator’s threat area. If the card is a **treachery**, place the card in the encounter discard pile unless otherwise instructed by the ability.*
             1. `TODO`
