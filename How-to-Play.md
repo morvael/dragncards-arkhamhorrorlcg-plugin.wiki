@@ -1,6 +1,7 @@
 This single-page walkthrough shows how to use hotkeys during a game round. Many hotkeys can be considered optional for advanced or solo players, but using them helps create a readable game log and is useful for when multiple players are taking turns asynchronously.
 
 * "Drawing an arrow" (`Shift-W`) is a handy way of indicating, in the game logs and visually in the game area, which cards are triggering the next gameplay step. For example, a player might draw an arrow (`Shift-W` to start the arrow) from [Daisy Walker: The Librarian](https://arkhamdb.com/card/01502) to [Old Book of Lore](https://arkhamdb.com/card/01531) (`Shift-W` to stop the arrow) to indicate they're using Daisy's additional action for that Tome's ability. They could then draw another arrow (`Shift-W` to start) from Old Book of Lore to another investigator (`Shift-W` to stop) to indicate which investigator will be the target of the ability. Once the action is complete, `Escape` will remove the visual arrows but keep their notation in the game log.
+* "Target card" (`T`) is another simple way of indicating which card's action you're performing.
 
 # Setup
 
