@@ -112,8 +112,6 @@ actions ... The three actions an investigator performs during his or her turn ma
                 1. Click the location and "Attempt to investigate".
                 2. To make a skill test, see [Skill Tests](#skill-tests).
                 3. To move a clue from a location to the investigator, use `'`.
-                4. To add Damage to a card, hover over the top and use `4`.
-                5. To add Horror to a card, hover over the top and use `5`.
             2. **Move** to a connecting location.
                 1. `TODO`
             3. **Draw** (draw 1 card).
@@ -127,8 +125,9 @@ actions ... The three actions an investigator performs during his or her turn ma
             7. **Fight** an enemy at your location.
                 1. Click the enemy and "Attempt to fight".
                 2. To make a skill test, see [Skill Tests](#skill-tests).
+                4. To add Damage to a card, hover over the top and use `4`.
+                5. To add Horror to a card, hover over the top and use `5`.
                 3. To discard an enemy card, use `X`.
-
             8. **Engage** an enemy at your location.
                 1. `TODO`
             9. Attempt to **evade** an enemy engaged with you.
