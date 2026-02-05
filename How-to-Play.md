@@ -83,7 +83,7 @@ RR: "Appendix II: Timing and Gameplay"
         4. *If the card is an **enemy**, spawn it following any spawn instruction the card bears. (A spawn instruction is any text bearing a "spawn" precursor.) If the encountered enemy has no spawn instruction, the enemy spawns engaged with the investigator encountering the
 card and is placed in that investigator’s threat area. If the card is a **treachery**, place the card in the encounter discard pile unless otherwise instructed by the ability.*
             1. `TODO`
-            2. To discard a treachery card, use `X`.
+            2. To discard a card, use `X`.
         5. *If the drawn card has the surge keyword, the investigator must draw another card.* Return to **[1.4]**.a.
         6. Once all investigators are done, use `ArrowDown` to move to the next game step.
     6. **[PLAYER WINDOW]** *Players may use free triggered abilities.*
@@ -126,9 +126,9 @@ actions ... The three actions an investigator performs during his or her turn ma
             7. **Fight** an enemy at your location.
                 1. Click the enemy and "Attempt to fight".
                 2. To make a skill test, see [Skill Tests](#skill-tests).
-                4. To add Damage to a card, hover over the top and use `4`.
-                5. To add Horror to a card, hover over the top and use `5`.
-                3. To discard an enemy card, use `X`.
+                4. To add/remove Damage, hover over the top/bottom of the card and use `4`.
+                5. To add/remove Horror, hover over the top/bottom of the card and use `5`.
+                3. To discard a card, use `X`.
             8. **Engage** an enemy at your location.
                 1. `TODO`
             9. Attempt to **evade** an enemy engaged with you.
