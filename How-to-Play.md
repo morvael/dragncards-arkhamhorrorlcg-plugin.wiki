@@ -115,7 +115,7 @@ actions ... The three actions an investigator performs during his or her turn ma
                 3. To move a clue from a location to the investigator, use `'`.
             2. **Move** to a connecting location.
                 1. Click the location and "Move to".
-                2. To reveal a location, hover over the card and use `F` to flip it.
+                2. To reveal a location, hover over it and use `F` to flip it.
             3. **Draw** (draw 1 card).
                 1. To draw a card, use `W`.
             4. **Resource** (gain 1 resource).
