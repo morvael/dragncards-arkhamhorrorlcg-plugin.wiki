@@ -19,9 +19,9 @@ RR: "Appendix III: Setting Up The Game"
 4. **Assemble and shuffle the investigator decks.**
     1. To load prebuilt starter decks, use `Menu > Load > Load prebuilt deck > Starter Decks`.
     2. To load custom decks from ArkhamDB or arkham.build, use `Menu > Load > Load via URL`.
-        1. If multi-handing, `Sit` in each seat and load that player's investigator deck.
-    3. DragnCards automatically shuffles investigator decks during the scenario setup procedure (below).
-    4. To shuffle manually, click the player deck's bar menu (<img src="https://upload.wikimedia.org/wikipedia/commons/1/1c/Octicons-three-bars.svg" width="10">) and choose `Shuffle`.
+    3. If multi-handing, `Sit` in each seat and load that player's investigator deck.
+    4. DragnCards automatically shuffles investigator decks during the scenario setup procedure (below).
+    5. To shuffle manually, click the player deck's bar menu (<img src="https://upload.wikimedia.org/wikipedia/commons/1/1c/Octicons-three-bars.svg" width="10">) and choose `Shuffle`.
 5. **Assemble token pool.**
     1. DragnCards implements the token pool as token hotkeys.
     2. To see a list of token hotkeys, and all other hotkeys, hold `Tab`.
