@@ -27,10 +27,11 @@ RR: "Appendix III: Setting Up The Game"
     2. To see a list of token hotkeys, and all other hotkeys, hold `Tab`.
 6. **Assemble the chaos bag.**
     1. To load a scenario, use `Menu > Load > Load prebuilt deck`.
-    2. DragnCards will prompt for starting physical and mental trauma for the current investigator.
         1. If multi-handing, `Sit` in each seat to set trauma for each investigator.
-    3. DragnCards will prompt the lead investigator to set the scenario's difficulty.
-    4. DragnCards automatically assembles the chaos bag, viewable with `B`.
+    2. DragnCards will prompt the lead investigator to set the scenario's difficulty.
+    3. DragnCards will prompt for starting physical and mental trauma for the current investigator.
+    4. Use the default chaos bag or paste a custom one from [the Chaos Bag Editor](https://ahlcg.derwinski.pl).
+    4. The chaos bag is viewable at any time with `B`.
 7. **Collect starting resources.**
     1. DragnCards automatically sets starting resources after loading the scenario (above).
 8. **Draw opening hands.**
